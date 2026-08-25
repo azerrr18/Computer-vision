@@ -1,2 +1,4 @@
-venv/
 .env
+bot.env
+__pycache__/
+*.pyc
