@@ -5,7 +5,7 @@ A Telegram bot that recognizes food in a photo and estimates its calories and ma
 ## Demo
 
 <p align="center">
-  <img src="assets/bot_reply.png" width="350" alt="Bot reply example">
+  <img src="https://github.com/azerrr18/Computer-vision/blob/main/Screenshot_20261126_203705_Telegram.jpg" width="350" alt="Bot reply example">
 </p>
 
 ## Features
@@ -42,7 +42,7 @@ BOT_TOKEN=your_telegram_bot_token
 Run:
 
 \`\`\`bash
-python [main.py]
+python [yolo.py]
 \`\`\`
 
 ## Author
